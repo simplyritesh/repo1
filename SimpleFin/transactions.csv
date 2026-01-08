@@ -1,0 +1,4 @@
+posted_date,description,amount,account_name,account_id,transaction_id,memo
+2026-01-02 17:30:00,Electronic Funds Transfer PAY CIBC Net Pay,1339.86,Chequing,ACT-d96a28f6-a6b4-4e2a-b943-2e113b800cf2,TRN-c1f742a0-08be-485b-a859-78fa959bc81a,
+2026-01-02 17:30:00,Electronic Funds Transfer PAY CIBC Net Pay,1339.86,Chequing,ACT-5492a0ae-eb4c-4118-8cd3-6b77f8418946,TRN-e3c8731a-54ac-40d1-af8b-6330cbafa5ed,
+2026-01-02 17:30:00,PAYROLL DEPOSIT CIBC Net Pay,1339.86,No Fee Chequing Account,ACT-17ffc4d2-faaf-4d7b-94be-4cddb5d6d3f5,TRN-dbac0b35-fd15-4419-a875-e5951c30f00c,

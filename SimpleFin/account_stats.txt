@@ -1,0 +1,267 @@
+======================================================================
+ACCOUNT STATISTICS REPORT
+Generated: 2026-01-02 07:28:21
+======================================================================
+
+Account: TOTAL CHECKING
+----------------------------------------------------------------------
+  Account ID: ACT-fcb178f5-74e9-4f95-91c5-062391550dab
+  Currency: USD
+  Balance: $993.20
+  Available Balance: $993.20
+  Balance Date: 2026-01-02 06:43:15
+  Total Transactions: 0
+
+======================================================================
+
+Account: TFSA 2
+----------------------------------------------------------------------
+  Account ID: ACT-ac98de29-6c00-4b17-8238-0f1a1f29dab5
+  Currency: USD
+  Balance: $1,151.88
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: SDRSP 2
+----------------------------------------------------------------------
+  Account ID: ACT-6439ed28-7afb-41e4-8403-a2b4dc6b84da
+  Currency: USD
+  Balance: $0.00
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: HIGH INTEREST TFSA SAVINGS ACCOUNT
+----------------------------------------------------------------------
+  Account ID: ACT-9ad8e10c-7c8b-413b-91a9-7e1010c5ff4d
+  Currency: USD
+  Balance: $352.44
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: TD UNLIMITED CHEQUING ACCOUNT
+----------------------------------------------------------------------
+  Account ID: ACT-7b7a71d9-c073-4e07-9ef3-7f18977205c1
+  Currency: USD
+  Balance: $4,348.84
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: US  DAILY INTEREST CHEQUING ACCOUNT
+----------------------------------------------------------------------
+  Account ID: ACT-00e8b6c0-b99c-4c18-ae14-14679daa11d7
+  Currency: USD
+  Balance: $238.75
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: US SDRSP 2
+----------------------------------------------------------------------
+  Account ID: ACT-8ff5b069-3bed-4279-b265-ba0a4d78201b
+  Currency: USD
+  Balance: $0.00
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: TD BUSINESS CASH BACK VISA †
+----------------------------------------------------------------------
+  Account ID: ACT-069f84ce-fa09-4166-99e8-64e2a4171947
+  Currency: USD
+  Balance: $-2,125.39
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: US TFSA 2
+----------------------------------------------------------------------
+  Account ID: ACT-321b9c05-d642-47e3-a4d6-52a14bcd4e1d
+  Currency: USD
+  Balance: $2,574.59
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: LINE OF CREDIT UNSECURED
+----------------------------------------------------------------------
+  Account ID: ACT-6287aa1d-0a49-4b72-be58-bbccbca04e71
+  Currency: USD
+  Balance: $-0.00
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:57:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: Chequing
+----------------------------------------------------------------------
+  Account ID: ACT-d96a28f6-a6b4-4e2a-b943-2e113b800cf2
+  Currency: CAD
+  Balance: $10,158.16
+  Available Balance: $10,158.16
+  Balance Date: 2026-01-02 06:47:27
+  Total Transactions: 1
+
+  Transaction Summary:
+    Total Debits: 0 transactions, $0.00
+    Total Credits: 1 transactions, $1,339.86
+    Largest Debit: $0.00
+    Largest Credit: $1,339.86
+    Average Transaction: $1,339.86
+    Date Range: 2026-01-02 to 2026-01-02
+
+======================================================================
+
+Account: CIBC MasterCard
+----------------------------------------------------------------------
+  Account ID: ACT-486709cf-3fc0-4884-af02-b084d5e0a4ad
+  Currency: CAD
+  Balance: $-1,929.90
+  Available Balance: $-23,070.10
+  Balance Date: 2026-01-02 06:47:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: CIBC VISA
+----------------------------------------------------------------------
+  Account ID: ACT-143f8a4d-b317-410e-91da-926d3166c4f3
+  Currency: CAD
+  Balance: $-0.00
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 06:47:27
+  Total Transactions: 0
+
+======================================================================
+
+Account: MBNA Rewards Platinum Plus® Mastercard® ····
+----------------------------------------------------------------------
+  Account ID: ACT-51fcee7a-fd01-4b1c-af49-6ad641349e01
+  Currency: CAD
+  Balance: $-9,049.39
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 07:06:15
+  Total Transactions: 0
+
+======================================================================
+
+Account: Chequing
+----------------------------------------------------------------------
+  Account ID: ACT-5492a0ae-eb4c-4118-8cd3-6b77f8418946
+  Currency: CAD
+  Balance: $10,158.16
+  Available Balance: $10,158.16
+  Balance Date: 2026-01-02 07:02:37
+  Total Transactions: 1
+
+  Transaction Summary:
+    Total Debits: 0 transactions, $0.00
+    Total Credits: 1 transactions, $1,339.86
+    Largest Debit: $0.00
+    Largest Credit: $1,339.86
+    Average Transaction: $1,339.86
+    Date Range: 2026-01-02 to 2026-01-02
+
+======================================================================
+
+Account: CIBC VISA
+----------------------------------------------------------------------
+  Account ID: ACT-cb1dfd7d-52b2-40ea-a916-1109462448a4
+  Currency: CAD
+  Balance: $-3,467.06
+  Available Balance: $-16,532.94
+  Balance Date: 2026-01-02 07:02:37
+  Total Transactions: 0
+
+======================================================================
+
+Account: Line of Credit
+----------------------------------------------------------------------
+  Account ID: ACT-5db66ba4-021d-4852-b6f2-193600430522
+  Currency: CAD
+  Balance: $-0.00
+  Available Balance: $-10,000.00
+  Balance Date: 2026-01-02 07:02:37
+  Total Transactions: 0
+
+======================================================================
+
+Account: Amazon.ca Rewards Mastercard® ····
+----------------------------------------------------------------------
+  Account ID: ACT-7824ca9f-e206-4e16-8c40-a56af2ab82d6
+  Currency: CAD
+  Balance: $-2,377.84
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 07:10:50
+  Total Transactions: 0
+
+======================================================================
+
+Account: No Fee Chequing Account
+----------------------------------------------------------------------
+  Account ID: ACT-17ffc4d2-faaf-4d7b-94be-4cddb5d6d3f5
+  Currency: CAD
+  Balance: $11,896.34
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 07:15:24
+  Total Transactions: 1
+
+  Transaction Summary:
+    Total Debits: 0 transactions, $0.00
+    Total Credits: 1 transactions, $1,339.86
+    Largest Debit: $0.00
+    Largest Credit: $1,339.86
+    Average Transaction: $1,339.86
+    Date Range: 2026-01-02 to 2026-01-02
+
+======================================================================
+
+Account: High Interest Savings Account
+----------------------------------------------------------------------
+  Account ID: ACT-1c4678e5-e4a1-4f5e-be27-27303ed7c338
+  Currency: CAD
+  Balance: $1,009.59
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 07:15:24
+  Total Transactions: 0
+
+======================================================================
+
+Account: PC® Mastercard®
+----------------------------------------------------------------------
+  Account ID: ACT-a16f1560-a04d-4d4a-806a-d910d8784f73
+  Currency: CAD
+  Balance: $-1,065.00
+  Available Balance: $0.00
+  Balance Date: 2026-01-02 07:19:11
+  Total Transactions: 0
+
+======================================================================
+
+OVERALL SUMMARY
+----------------------------------------------------------------------
+Total Accounts: 21
+Total Balance: $22,867.37
+Total Transactions: 3
+
+======================================================================

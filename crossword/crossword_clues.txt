@@ -1,0 +1,14 @@
+CROSSWORD CLUES
+==================================================
+
+1 right = DUCK
+2 down = LION
+3 right = BEAR
+4 right = WOLF
+5 right = GOAT
+6 down = CAT
+7 right = DOG
+8 right = COW
+
+==================================================
+Total words: 8

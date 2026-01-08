@@ -1,0 +1,12 @@
+CROSSWORD CLUES
+==================================================
+
+1 down = HELLO
+2 down = WORLD
+3 right = FUNNY
+4 right = THIS
+5 down = VERY
+6 down = IS
+
+==================================================
+Total words: 6
